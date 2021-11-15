@@ -9,14 +9,30 @@
 
 ## **Doctor accounts you can use:**
 ```
-- email: 'doctor1@gmail.com',
+- email: 'doctor_1@clinic.com',
   password: '12345678'
 
-- email: 'doctor2@gmail.com',
+- email: 'doctor_2@clinic.com',
   password: '12345678'
 
-- email: 'doctor3@gmail.com',
+- email: 'doctor_3@clinic.com',
   password: '12345678'
+```
+## **Patient accounts you can use:**
+```
+- email: 'ivanov@gmail.com',
+  password: 'qwerty1234'
+
+- email: 'petrov@gmail.com',
+  password: 'qwerty1234'
+
+- email: 'sidorova@gmail.com',
+  password: 'qwerty1234'
+```
+## **Administrator:**
+```
+- email: 'admin@clinic.com',
+  password: 'admin12345678'
 ```
 ## **Local run**
 
