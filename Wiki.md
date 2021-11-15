@@ -1,7 +1,7 @@
 # Med Center wiki
 
 **Med Center API** allows you to:
-  - create token-based authentication using roles (**doctor** and **patient**). Registration is available for patients only.
+  - create token-based authentication using roles (**admin**, **doctor** and **patient**). Registration is available for patients only. A doctor can be created/updated/deleted by an administrator only.
   - create queues to different doctors and delete current patient from the specified queue (using *Redis*)
   - create multiple resolutions for patients and delete specified one (doctor's functionality)
   - return user's information (name, email, gender, birth date)
