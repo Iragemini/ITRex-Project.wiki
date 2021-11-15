@@ -32,11 +32,11 @@
 - Specify environment variables in the created file:
 
 ```
-MYSQLDB_USER=root
-MYSQLDB_ROOT_PASSWORD=<your db password>
-MYSQLDB_DATABASE=itrex-mysql
-MYSQLDB_LOCAL_PORT=3306
-MYSQLDB_DOCKER_PORT=3306
+DB_USER=postgres
+DB_PASSWORD==<your db password>
+MYSQLDB_DATABASE=med_center
+PG_LOCAL_PORT=5432
+PG_DOCKER_PORT=5432
 
 NODE_LOCAL_PORT=3000
 NODE_DOCKER_PORT=3000
