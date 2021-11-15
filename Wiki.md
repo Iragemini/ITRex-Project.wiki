@@ -71,4 +71,4 @@ JWT_SECRET=<your secret key>
 
 ## **Tests**
 
-- tests start with `npm run test` command
+- tests start with `npm run test ./test/unit/postgres` command
