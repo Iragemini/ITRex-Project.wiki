@@ -1,6 +1,6 @@
 ## API Request Examples
 
-**Endpoint descriptions** (see Swagger doc):
+**Endpoint descriptions** (see Swagger doc (outdated)):
 
 ## Sing up
 To use the application patients need to register. Example:
